@@ -1454,6 +1454,14 @@
       "evaluated_minutes": 9616,
       "matches": 88,
       "source": "match_archive"
+    },
+    {
+      "timestamp": "2026-12-06T05:42:04+00:00",
+      "log_loss": 0.320939,
+      "threshold": 0.5,
+      "evaluated_minutes": 9616,
+      "matches": 88,
+      "source": "match_archive"
     }
   ]
 }
